@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Figurines dinosaures Schleich — Collection soignée sur Vinted</title>
+<meta name="description" content="Des figurines Schleich sélectionnées avec soin, vendues par une passionnée. Parents, enfants, collectionneurs : trouvez le dino qu'il vous faut. Voir la boutique sur Vinted.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --color-bg:        #FFFFFF;
+  --color-bg-soft:   #F2F9F5;
+  --color-primary:   #F26B8A;
+  --color-secondary: #7DD3C4;
+  --color-accent:    #FF4A6E;
+  --color-text:      #1A1A2E;
+  --color-muted:     #6B6B8A;
+  --color-joy:       #FFD166;
+  --color-danger:    #E53E3E;
+  --font-display: 'Fredoka One', cursive;
+  --font-body:    'Nunito', sans-serif;
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: clamp(4rem, 8vw, 8rem);
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 2rem;
+  --radius-pill: 99px;
+  --shadow-card:
+    0 1px 2px hsl(173 52% 20% / 0.06),
+    0 4px 12px hsl(173 52% 20% / 0.10);
+  --shadow-card-hover:
+    0 4px 8px hsl(173 52% 20% / 0.08),
+    0 12px 28px hsl(173 52% 20% / 0.16);
+  --shadow-btn: 0 2px 8px hsl(348 100% 64% / 0.35);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 1.5vw + 0.25rem, 1.125rem);
+  line-height: 1.6;
+  color: var(--color-text);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 3rem);
+}
+
+/* ── TYPOGRAPHY ── */
+
+h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw + 1rem, 4.5rem);
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--color-text);
+}
+
+h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3vw + 0.75rem, 3rem);
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--color-text);
+}
+
+h3 {
+  font-family: var(--font-body);
+  font-size: clamp(1.25rem, 2vw + 0.5rem, 1.75rem);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+p {
+  max-width: 65ch;
+  line-height: 1.6;
+}
+
+/* ── BUTTONS ── */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.75rem 2rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: transform 150ms ease-out, box-shadow 150ms ease-out;
+  text-decoration: none;
+}
+
+.btn--primary {
+  background: var(--color-accent);
+  color: #FFFFFF;
+  box-shadow: var(--shadow-btn);
+}
+
+.btn--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px hsl(348 100% 64% / 0.45);
+}
+
+.btn--primary:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.btn--secondary {
+  background: var(--color-bg-soft);
+  color: var(--color-text);
+  border: 2px solid var(--color-secondary);
+}
+
+.btn--secondary:hover {
+  transform: translateY(-2px);
+  background: var(--color-secondary);
+  color: #FFFFFF;
+}
+
+.btn--secondary:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.btn--card {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.75rem 1.5rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 700;
+  background: var(--color-accent);
+  color: #FFFFFF;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: transform 150ms ease-out, box-shadow 150ms ease-out;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: auto;
+}
+
+.btn--card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-btn);
+}
+
+.btn--card:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* ── NAV ── */
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid hsl(173 52% 65% / 0.2);
+}
+
+.nav__inner {
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 3rem);
+  padding-block: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.nav__logo {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav__logo-emoji {
+  font-size: 1.75rem;
+}
+
+.nav__cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 1.5rem;
+  background: var(--color-accent);
+  color: #FFFFFF;
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-btn);
+  transition: transform 150ms ease-out, box-shadow 150ms ease-out;
+  text-decoration: none;
+}
+
+.nav__cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px hsl(348 100% 64% / 0.45);
+}
+
+.nav__cta:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* ── HERO ── */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding-block: var(--space-xl);
+  background: var(--color-bg);
+}
+
+.hero__decor {
+  position: absolute;
+  pointer-events: none;
+  aria-hidden: true;
+}
+
+.hero__decor--1 {
+  top: -4rem;
+  right: -4rem;
+  width: 28rem;
+  height: 28rem;
+  opacity: 0.25;
+}
+
+.hero__decor--2 {
+  bottom: 2rem;
+  left: -3rem;
+  width: 18rem;
+  height: 18rem;
+  opacity: 0.18;
+}
+
+.hero__decor--3 {
+  top: 40%;
+  right: 20%;
+  width: 6rem;
+  height: 6rem;
+  opacity: 0.3;
+}
+
+.hero__inner {
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 3rem);
+  display: grid;
+  gap: var(--space-lg);
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .hero__inner {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-xl);
+  }
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.375rem 1rem;
+  background: var(--color-joy);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 700;
+  border-radius: var(--radius-pill);
+  width: fit-content;
+  transform: rotate(-1.5deg);
+}
+
+.hero__title {
+  color: var(--color-text);
+}
+
+.hero__title em {
+  font-style: normal;
+  color: var(--color-primary);
+}
+
+.hero__subline {
+  font-size: clamp(1.125rem, 2vw + 0.25rem, 1.375rem);
+  font-weight: 600;
+  color: var(--color-text);
+  max-width: 55ch;
+}
+
+.hero__body {
+  color: var(--color-muted);
+  max-width: 55ch;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  align-items: center;
+}
+
+.hero__image-wrap {
+  position: relative;
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.hero__img-card {
+  background: var(--color-bg-soft);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-card);
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+}
+
+.hero__img-card:first-child {
+  grid-row: span 2;
+  aspect-ratio: auto;
+}
+
+.hero__img-card img {
+  width: 80%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 16px hsl(173 52% 20% / 0.15));
+  transition: transform 200ms ease-out, opacity 350ms ease-out;
+  animation: imgReveal 350ms ease-out both;
+}
+
+@keyframes imgReveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── SECTION BASE ── */
+
+.section {
+  padding-block: var(--space-xl);
+}
+
+.section--alt {
+  background: var(--color-bg-soft);
+  position: relative;
+  overflow: hidden;
+}
+
+.section__header {
+  text-align: center;
+  max-width: 720px;
+  margin-inline: auto;
+  margin-bottom: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.section__subline {
+  font-size: clamp(1rem, 1.5vw + 0.25rem, 1.25rem);
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+.section__body {
+  color: var(--color-muted);
+  margin-inline: auto;
+}
+
+/* ── COLLECTION GRID ── */
+
+.collection__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+}
+
+.card:hover {
+  transform: scale(1.04) translateY(-4px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.card__image-wrap {
+  background: var(--color-bg-soft);
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.card__image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 16px hsl(173 52% 20% / 0.15));
+  animation: imgReveal 350ms ease-out both;
+}
+
+.card__body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  flex: 1;
+}
+
+.card__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  background: hsl(173 52% 65% / 0.2);
+  color: hsl(173 52% 35%);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  border-radius: var(--radius-pill);
+  width: fit-content;
+}
+
+.card__name {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--color-text);
+  line-height: 1.3;
+}
+
+.card__price {
+  font-family: var(--font-body);
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  line-height: 1.2;
+  margin-top: auto;
+}
+
+/* ── WHY SCHLEICH ── */
+
+.why__inner {
+  display: grid;
+  gap: var(--space-lg);
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .why__inner {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-xl);
+  }
+}
+
+.why__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.why__body {
+  color: var(--color-muted);
+}
+
+.why__args {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.why__arg {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.25rem;
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.why__arg-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.why__arg-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.why__arg-title {
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.why__arg-text {
+  font-size: 0.9375rem;
+  color: var(--color-muted);
+  line-height: 1.5;
+}
+
+/* ── HOW TO BUY ── */
+
+.how__steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 1.5rem;
+  margin-top: var(--space-lg);
+}
+
+.step {
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
+  padding: 2rem 1.5rem;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  position: relative;
+}
+
+.step__number {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: #FFFFFF;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.step__title {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.step__text {
+  font-size: 0.9375rem;
+  color: var(--color-muted);
+  line-height: 1.5;
+}
+
+.how__cta {
+  margin-top: var(--space-lg);
+  text-align: center;
+}
+
+/* ── ABOUT ── */
+
+.about__inner {
+  max-width: 720px;
+  margin-inline: auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  align-items: center;
+}
+
+.about__avatar {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  background: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  flex-shrink: 0;
+}
+
+.about__body {
+  color: var(--color-muted);
+  font-size: clamp(1rem, 1.5vw + 0.25rem, 1.125rem);
+  line-height: 1.7;
+  max-width: 60ch;
+  margin-inline: auto;
+}
+
+/* ── SECTION DECOR ── */
+
+.section--alt .section__decor {
+  position: absolute;
+  pointer-events: none;
+}
+
+.section__decor--a {
+  bottom: -3rem;
+  right: -3rem;
+  opacity: 0.3;
+}
+
+.section__decor--b {
+  top: -2rem;
+  left: -2rem;
+  opacity: 0.25;
+}
+
+/* ── FOOTER ── */
+
+.footer {
+  background: var(--color-text);
+  color: rgba(255, 255, 255, 0.7);
+  padding-block: var(--space-lg);
+}
+
+.footer__inner {
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  align-items: center;
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .footer__inner {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+.footer__logo {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--color-primary);
+}
+
+.footer__links {
+  display: flex;
+  gap: var(--space-md);
+  list-style: none;
+}
+
+.footer__links a {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  transition: color 150ms ease-out;
+}
+
+.footer__links a:hover {
+  color: var(--color-secondary);
+}
+
+.footer__links a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.footer__copy {
+  font-size: 0.8125rem;
+}
+
+/* ── HAMBURGER ── */
+
+.nav__hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 0.5rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.nav__hamburger:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.nav__hamburger-bar {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--color-text);
+  border-radius: 2px;
+  transition: transform 250ms ease-out, opacity 250ms ease-out;
+}
+
+@media (max-width: 1023px) {
+  .nav__hamburger {
+    display: flex;
+  }
+  .nav__cta {
+    display: none;
+  }
+}
+
+/* Drawer overlay */
+.nav__drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(26, 26, 46, 0.4);
+  z-index: 199;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 250ms ease-out;
+}
+
+.nav__drawer-overlay.is-open {
+  opacity: 1;
+  pointer-events: all;
+}
+
+/* Drawer panel */
+.nav__drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(320px, 85vw);
+  height: 100%;
+  background: var(--color-bg);
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.5rem;
+  gap: 1.5rem;
+  transform: translateX(100%);
+  transition: transform 250ms ease-out;
+  box-shadow: -4px 0 24px hsl(173 52% 20% / 0.12);
+}
+
+.nav__drawer.is-open {
+  transform: translateX(0);
+}
+
+.nav__drawer-close {
+  align-self: flex-end;
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: var(--color-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+}
+
+.nav__drawer-close:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.nav__drawer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.nav__drawer-links a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.625rem 0.75rem;
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-text);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: background 150ms ease-out, color 150ms ease-out;
+}
+
+.nav__drawer-links a:hover {
+  background: var(--color-bg-soft);
+  color: var(--color-primary);
+}
+
+.nav__drawer-links a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.nav__drawer-cta {
+  margin-top: auto;
+}
+
+/* ── REDUCED MOTION ── */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ── NAVIGATION ── -->
+<header>
+  <nav class="nav" aria-label="Navigation principale">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo" aria-label="Accueil — Boutique Dino Schleich">
+        <span class="nav__logo-emoji" aria-hidden="true">🦕</span>
+        Dino Schleich
+      </a>
+      <a href="#collection" class="nav__cta">Voir la collection</a>
+      <button
+        class="nav__hamburger"
+        id="nav-hamburger"
+        aria-label="Menu"
+        aria-expanded="false"
+        aria-controls="nav-drawer"
+      >
+        <span class="nav__hamburger-bar"></span>
+        <span class="nav__hamburger-bar"></span>
+        <span class="nav__hamburger-bar"></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- ── DRAWER ── -->
+<div class="nav__drawer-overlay" id="nav-overlay" aria-hidden="true"></div>
+<nav
+  class="nav__drawer"
+  id="nav-drawer"
+  aria-label="Menu mobile"
+  aria-hidden="true"
+>
+  <button class="nav__drawer-close" id="nav-drawer-close" aria-label="Fermer le menu">✕</button>
+  <ul class="nav__drawer-links">
+    <li><a href="#collection">Collection</a></li>
+    <li><a href="#pourquoi">Pourquoi Schleich</a></li>
+    <li><a href="#acheter">Comment acheter</a></li>
+    <li><a href="#about">À propos</a></li>
+  </ul>
+  <div class="nav__drawer-cta">
+    <a href="#vinted" class="btn btn--primary" style="width:100%; justify-content:center;">Voir la boutique sur Vinted</a>
+  </div>
+</nav>
+
+<script>
+(function () {
+  var hamburger = document.getElementById('nav-hamburger');
+  var drawer = document.getElementById('nav-drawer');
+  var overlay = document.getElementById('nav-overlay');
+  var closeBtn = document.getElementById('nav-drawer-close');
+
+  function openMenu() {
+    drawer.classList.add('is-open');
+    overlay.classList.add('is-open');
+    hamburger.setAttribute('aria-expanded', 'true');
+    drawer.setAttribute('aria-hidden', 'false');
+    overlay.setAttribute('aria-hidden', 'false');
+    closeBtn.focus();
+  }
+
+  function closeMenu() {
+    drawer.classList.remove('is-open');
+    overlay.classList.remove('is-open');
+    hamburger.setAttribute('aria-expanded', 'false');
+    drawer.setAttribute('aria-hidden', 'true');
+    overlay.setAttribute('aria-hidden', 'true');
+    hamburger.focus();
+  }
+
+  hamburger.addEventListener('click', openMenu);
+  closeBtn.addEventListener('click', closeMenu);
+  overlay.addEventListener('click', closeMenu);
+
+  // Close on link click
+  drawer.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', closeMenu);
+  });
+
+  // Escape key
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && drawer.classList.contains('is-open')) {
+      closeMenu();
+    }
+  });
+})();
+</script>
+
+<!-- ── HERO ── -->
+<section class="hero" aria-labelledby="hero-title">
+
+  <!-- Décorations SVG -->
+  <svg class="hero__decor hero__decor--1" viewBox="0 0 448 448" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <circle cx="224" cy="224" r="224" fill="#FFD166"/>
+  </svg>
+  <svg class="hero__decor hero__decor--2" viewBox="0 0 288 288" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <circle cx="144" cy="144" r="144" fill="#7DD3C4"/>
+  </svg>
+  <svg class="hero__decor hero__decor--3" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <circle cx="48" cy="48" r="48" fill="#F26B8A"/>
+  </svg>
+
+  <div class="hero__inner">
+    <div class="hero__content">
+      <span class="hero__badge" aria-label="Nouveautés disponibles">
+        <span aria-hidden="true">✨</span> Nouveautés disponibles
+      </span>
+      <h1 class="hero__title" id="hero-title">
+        Les dinos méritent mieux qu'un <em>bac à jouets.</em>
+      </h1>
+      <p class="hero__subline">
+        Une collection de figurines Schleich choisies une par une, par quelqu'un qui connaît vraiment ses dinosaures.
+      </p>
+      <p class="hero__body">
+        Chaque pièce est inspectée, photographiée honnêtement, vendue avec soin. Pas de mauvaise surprise — juste de belles figurines qui attendent leur prochaine étagère.
+      </p>
+      <div class="hero__actions">
+        <a href="#collection" class="btn btn--primary">
+          Voir la boutique sur Vinted
+        </a>
+      </div>
+    </div>
+
+    <div class="hero__image-wrap" aria-hidden="true">
+      <div class="hero__grid">
+        <div class="hero__img-card">
+          <img
+            src="https://placehold.co/400x400/F2F9F5/7DD3C4?text=%F0%9F%A6%96"
+            alt="Figurine T-Rex Schleich"
+            loading="eager"
+          >
+        </div>
+        <div class="hero__img-card">
+          <img
+            src="https://placehold.co/300x300/F2F9F5/F26B8A?text=%F0%9F%A6%95"
+            alt="Figurine Triceratops Schleich"
+            loading="eager"
+          >
+        </div>
+        <div class="hero__img-card">
+          <img
+            src="https://placehold.co/300x300/F2F9F5/FFD166?text=%F0%9F%A6%95"
+            alt="Figurine Brachiosaurus Schleich"
+            loading="eager"
+          >
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── COLLECTION ── -->
+<section class="section" id="collection" aria-labelledby="collection-title">
+  <div class="container">
+    <header class="section__header">
+      <h2 id="collection-title">Une gamme complète, triée à la main.</h2>
+      <p class="section__subline">Herbivores, carnivores, raretés, séries — il y en a pour tous les profils.</p>
+      <p class="section__body">
+        Chaque figurine est examinée avant mise en vente : état, détails, peinture. Les lots sont pensés pour les collectionneurs qui veulent compléter une série, et pour les parents qui cherchent le dino préféré de leur enfant.
+      </p>
+    </header>
+
+    <ul class="collection__grid" role="list" aria-label="Figurines disponibles">
+
+      <li class="card">
+        <div class="card__image-wrap">
+          <img
+            src="https://placehold.co/400x400/F2F9F5/F26B8A?text=%F0%9F%A6%96"
+            alt="Figurine T-Rex Schleich — vue de profil"
+            loading="lazy"
+          >
+        </div>
+        <div class="card__body">
+          <span class="card__badge">Carnivore</span>
+          <h3 class="card__name">T-Rex</h3>
+          <p class="card__price">24,90&nbsp;€</p>
+          <a href="#vinted" class="btn--card">Voir sur Vinted</a>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card__image-wrap">
+          <img
+            src="https://placehold.co/400x400/F2F9F5/7DD3C4?text=%F0%9F%A6%95"
+            alt="Figurine Stegosaurus Schleich — vue de profil"
+            loading="lazy"
+          >
+        </div>
+        <div class="card__body">
+          <span class="card__badge">Herbivore</span>
+          <h3 class="card__name">Stegosaurus</h3>
+          <p class="card__price">18,50&nbsp;€</p>
+          <a href="#vinted" class="btn--card">Voir sur Vinted</a>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card__image-wrap">
+          <img
+            src="https://placehold.co/400x400/F2F9F5/FFD166?text=%F0%9F%A6%95"
+            alt="Figurine Triceratops Schleich — vue de profil"
+            loading="lazy"
+          >
+        </div>
+        <div class="card__body">
+          <span class="card__badge">Herbivore</span>
+          <h3 class="card__name">Triceratops</h3>
+          <p class="card__price">21,00&nbsp;€</p>
+          <a href="#vinted" class="btn--card">Voir sur Vinted</a>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card__image-wrap">
+          <img
+            src="https://placehold.co/400x400/F2F9F5/7DD3C4?text=%F0%9F%A6%95"
+            alt="Figurine Brachiosaurus Schleich — vue de profil"
+            loading="lazy"
+          >
+        </div>
+        <div class="card__body">
+          <span class="card__badge">Herbivore</span>
+          <h3 class="card__name">Brachiosaurus</h3>
+          <p class="card__price">25,90&nbsp;€</p>
+          <a href="#vinted" class="btn--card">Voir sur Vinted</a>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card__image-wrap">
+          <img
+            src="https://placehold.co/400x400/F2F9F5/F26B8A?text=%F0%9F%A6%96"
+            alt="Figurine Velociraptor Schleich — vue de profil"
+            loading="lazy"
+          >
+        </div>
+        <div class="card__body">
+          <span class="card__badge">Carnivore</span>
+          <h3 class="card__name">Velociraptor</h3>
+          <p class="card__price">14,90&nbsp;€</p>
+          <a href="#vinted" class="btn--card">Voir sur Vinted</a>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card__image-wrap">
+          <img
+            src="https://placehold.co/400x400/F2F9F5/F26B8A?text=%F0%9F%A6%96"
+            alt="Figurine Spinosaurus Schleich — vue de profil"
+            loading="lazy"
+          >
+        </div>
+        <div class="card__body">
+          <span class="card__badge">Carnivore</span>
+          <h3 class="card__name">Spinosaurus</h3>
+          <p class="card__price">22,00&nbsp;€</p>
+          <a href="#vinted" class="btn--card">Voir sur Vinted</a>
+        </div>
+      </li>
+
+    </ul>
+
+    <div style="text-align: center; margin-top: var(--space-lg);">
+      <a href="#vinted" class="btn btn--primary">Explorer la collection</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── WHY SCHLEICH ── -->
+<section class="section section--alt" aria-labelledby="why-title">
+
+  <!-- Décorations SVG section alternée -->
+  <svg class="section__decor section__decor--a" width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <circle cx="100" cy="100" r="100" fill="#FFD166"/>
+  </svg>
+  <svg class="section__decor section__decor--b" width="140" height="140" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <circle cx="70" cy="70" r="70" fill="#7DD3C4"/>
+  </svg>
+
+  <div class="container">
+    <div class="why__inner">
+
+      <div class="why__text">
+        <h2 id="why-title">Schleich, c'est la référence. Et on sait pourquoi.</h2>
+        <p class="section__subline">Précision anatomique, matière solide, finitions peintes à la main — ce ne sont pas des jouets ordinaires.</p>
+        <p class="why__body">
+          Les figurines Schleich sont sculptées d'après des données paléontologiques réelles. Elles durent des années. C'est pour ça qu'elles se collectionnent — et qu'elles valent le prix.
+        </p>
+      </div>
+
+      <div class="why__args" role="list" aria-label="Arguments Schleich">
+
+        <div class="why__arg" role="listitem">
+          <span class="why__arg-icon" aria-hidden="true">🔬</span>
+          <div class="why__arg-content">
+            <span class="why__arg-title">Précision anatomique</span>
+            <p class="why__arg-text">Chaque figurine est sculptée d'après des données scientifiques réelles — proportions, texture de peau, posture. Pas une approximation jouet.</p>
+          </div>
+        </div>
+
+        <div class="why__arg" role="listitem">
+          <span class="why__arg-icon" aria-hidden="true">🛡️</span>
+          <div class="why__arg-content">
+            <span class="why__arg-title">Durabilité éprouvée</span>
+            <p class="why__arg-text">Fabriquées en PVC de qualité premium, les figurines Schleich résistent aux années d'utilisation intense. Elles se transmettent, pas juste se jettent.</p>
+          </div>
+        </div>
+
+        <div class="why__arg" role="listitem">
+          <span class="why__arg-icon" aria-hidden="true">🎨</span>
+          <div class="why__arg-content">
+            <span class="why__arg-title">Finition peinte à la main</span>
+            <p class="why__arg-text">Chaque détail de couleur est appliqué à la main. Le résultat : une richesse visuelle qu'aucune figurine plastique injectée ne peut égaler.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── HOW TO BUY ── -->
+<section class="section" aria-labelledby="how-title">
+  <div class="container">
+    <header class="section__header">
+      <h2 id="how-title">Simple comme trois clics.</h2>
+      <p class="section__subline">Pas de formulaire, pas de compte compliqué — juste Vinted.</p>
+    </header>
+
+    <ol class="how__steps" role="list" aria-label="Étapes pour acheter">
+
+      <li class="step">
+        <div class="step__number" aria-hidden="true">1</div>
+        <h3 class="step__title">Parcourez la boutique sur Vinted</h3>
+        <p class="step__text">Rendez-vous sur ma boutique Vinted. Toutes les figurines sont photographiées honnêtement, avec leur état réel visible.</p>
+      </li>
+
+      <li class="step">
+        <div class="step__number" aria-hidden="true">2</div>
+        <h3 class="step__title">Choisissez votre figurine (ou votre lot)</h3>
+        <p class="step__text">Une figurine seule ou un lot thématique — herbivores, carnivores, séries. Il y a de quoi compléter une belle collection.</p>
+      </li>
+
+      <li class="step">
+        <div class="step__number" aria-hidden="true">3</div>
+        <h3 class="step__title">Achetez en direct — paiement sécurisé, livraison soignée</h3>
+        <p class="step__text">Paiement sécurisé via Vinted, livraison soignée. Votre figurine arrive protégée, prête à rejoindre son étagère.</p>
+      </li>
+
+    </ol>
+
+    <div class="how__cta">
+      <a href="#vinted" class="btn btn--primary">Aller sur Vinted</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── À PROPOS ── -->
+<section class="section section--alt" id="about" aria-labelledby="about-title">
+
+  <svg class="section__decor section__decor--a" width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <circle cx="90" cy="90" r="90" fill="#F26B8A"/>
+  </svg>
+
+  <div class="container">
+    <div class="about__inner">
+      <div class="about__avatar" aria-hidden="true">🦕</div>
+      <h2 id="about-title">Derrière la boutique, une vraie passionnée.</h2>
+      <p class="section__subline" style="max-width: 55ch; text-align: center;">
+        Pas un revendeur — quelqu'un qui aime les dinos depuis longtemps.
+      </p>
+      <p class="about__body">
+        Cette collection, c'est des années de curiosité pour la paléontologie et les beaux objets. Je sais distinguer un Spinosaurus d'un Baryonyx, et je sais repérer une figurine en bon état. Ce que je vends, je l'aurais gardé — ou offert à quelqu'un qui y tient vraiment.
+      </p>
+      <a href="#vinted" class="btn btn--primary">Me contacter sur Vinted</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer class="footer">
+  <div class="footer__inner">
+    <span class="footer__logo">🦕 Dino Schleich</span>
+    <nav aria-label="Liens footer">
+      <ul class="footer__links">
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#vinted">Vinted</a></li>
+        <li><a href="#about">À propos</a></li>
+      </ul>
+    </nav>
+    <small class="footer__copy">© 2026 Dino Schleich — Tous droits réservés</small>
+  </div>
+</footer>
+
+</body>
+</html>
